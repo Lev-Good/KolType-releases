@@ -1,1 +1,1 @@
-7f7fc6af7b803cfe8b800207f03d07a88451c0c865b7b1d7f82bd4bdece8f30b  KolType-Setup.exe
+7c0ea3cfe178f6759a2cc428c6c412ba1b86c6463f84232b71f5af12227ce462  KolType-Setup.exe
