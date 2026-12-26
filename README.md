@@ -4,7 +4,7 @@
 
 עומדים בכל תיבת טקסט, לוחצים על המיקרופון ליד השעון ומדברים. הטקסט נכתב שם, ובתיבת חיפוש גם מופעל החיפוש. הזיהוי נעשה כולו במחשב, בלי אינטרנט.
 
-**[להורדת קובץ ההתקנה, גרסה 1.4](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
+**[להורדת קובץ ההתקנה, גרסה 1.5](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
 
 ## התקנה
 1. מורידים את `KolType-Setup.exe` מהקישור שלמעלה ומפעילים. אין צורך בהרשאות מנהל.
@@ -12,10 +12,11 @@
 3. בוחרים מנוע זיהוי, והוא יורד פעם אחת. אם מקור ההורדה חסום בסינון, התוכנה עוברת לבד למקור אחר.
 
 ## מה עוד יש
-- תמלול של קובץ הקלטה או וידאו
+- תמלול של קובצי הקלטה ווידאו, עם חותמות זמן וכתוביות (SRT)
+- הפרדת דוברים בתמלול: רכיב לבחירה, 69 מ"ב
 - היסטוריית הכתבות. נשמרת רק במחשב, ואפשר לכבות
 - הסרת מילות מילוי, לבחירה
-- עדכון אוטומטי מגרסה 1.4: בדיקה פעם ביום מול המאגר הזה, ואפשר לכבות. מי שהתקין גרסה קודמת מתקין את 1.4 פעם אחת ידנית.
+- עדכון אוטומטי מגרסה 1.4: בדיקה פעם ביום מול המאגר הזה, ואפשר לכבות. מי שהתקין גרסה קודמת מתקין את הגרסה החדשה פעם אחת ידנית.
 
 דרישות: Windows 10 או 11 של 64 סיביות, ומיקרופון.
 
@@ -31,8 +32,9 @@
 |---|---|---|
 | `fast` | [thewh1teagle/parakeet-tdt-0.6b-v3-he](https://huggingface.co/thewh1teagle/parakeet-tdt-0.6b-v3-he), על בסיס [NVIDIA Parakeet TDT 0.6b v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
 | `accurate` | [ivrit-ai/whisper-large-v3-turbo-ggml](https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml), על בסיס OpenAI Whisper | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+| `speakers` | רכיב הפרדת הדוברים: [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx), [ONNX Runtime](https://github.com/microsoft/onnxruntime), [pyannote segmentation 3.0](https://huggingface.co/pyannote/segmentation-3.0), NVIDIA NeMo TitaNet-S | Apache-2.0, ‏MIT, ‏MIT, ‏[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). הנוסחים המלאים בתוך הקובץ |
 
-התוכן לא שונה, רק חולק לחלקים.
+המודלים `fast` ו־`accurate` לא שונו, רק חולקו לחלקים. מודלי הדוברים הומרו לפורמט ONNX בידי פרויקט sherpa-onnx.
 
 ## זכויות
 מאגר זה מכיל קובצי הפצה בלבד. פיתוח: [לב טוב דיגיטל](https://digital.levtov.uk/).<br>
