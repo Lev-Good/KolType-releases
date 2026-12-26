@@ -4,20 +4,32 @@
 
 עומדים בכל תיבת טקסט, לוחצים על המיקרופון ליד השעון ומדברים. הטקסט נכתב שם, ובתיבת חיפוש גם מופעל החיפוש. הזיהוי נעשה כולו במחשב, בלי אינטרנט.
 
-**[להורדת הגרסה האחרונה](https://github.com/Lev-Good/KolType-releases/releases/latest)**
+**[להורדת קובץ ההתקנה, גרסה 1.2](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
 
 ## התקנה
-1. בדף הגרסה האחרונה מורידים את `KolType-Setup.exe` ומפעילים. אין צורך בהרשאות מנהל.
+1. מורידים את `KolType-Setup.exe` מהקישור שלמעלה ומפעילים. אין צורך בהרשאות מנהל.
 2. אם Windows מציג אזהרה: "מידע נוסף" ← "הפעל בכל זאת".
 3. בוחרים מנוע זיהוי, והוא יורד פעם אחת. אם מקור ההורדה חסום בסינון, התוכנה עוברת לבד למקור אחר.
 
 דרישות: Windows 10 או 11 של 64 סיביות, ומיקרופון.
 
-## המחשב חסום לגמרי להורדה?
-מורידים במחשב אחר את אחד הקבצים מ[דף המודלים](https://github.com/Lev-Good/KolType-releases/releases/tag/models-1), מעבירים, ובוחרים בתוכנה "יש לי כבר את הקובץ…".
+## כל מקורות ההורדה חסומים במחשב?
+מורידים במחשב אחר את אחד הקבצים, מעבירים, ובוחרים בתוכנה "יש לי כבר את הקובץ…":
+- [המנוע המהיר, 0.7 ג'יגה](https://huggingface.co/thewh1teagle/parakeet-tdt-0.6b-v3-he/resolve/003720491ed0d2699a4c9e204b9ca19d6f1fe8a1/parakeet-tdt-0.6b-v3-he.q8_0.gguf)
+- [המנוע המדויק, 1.6 ג'יגה](https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml/resolve/2130c78e4a9cb4914cc4df91a1c3031407789705/ggml-model.bin)
+
+## התיקייה `models`
+עותק מדויק של המודלים, מחולק לחלקים של 90 מ"ב. התוכנה מורידה ומחברת אותם לבד כשהמקור הראשי חסום. **אין למחוק או לשנות את הקבצים האלה.**
+
+| תיקייה | מקור | רישיון |
+|---|---|---|
+| `fast` | [thewh1teagle/parakeet-tdt-0.6b-v3-he](https://huggingface.co/thewh1teagle/parakeet-tdt-0.6b-v3-he), על בסיס [NVIDIA Parakeet TDT 0.6b v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3) | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| `accurate` | [ivrit-ai/whisper-large-v3-turbo-ggml](https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml), על בסיס OpenAI Whisper | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) |
+
+התוכן לא שונה, רק חולק לחלקים.
 
 ## זכויות
 מאגר זה מכיל קובצי הפצה בלבד. פיתוח: [לב טוב דיגיטל](https://digital.levtov.uk/).<br>
-© 2026 לב טוב דיגיטל. כל הזכויות שמורות. המודלים שייכים ליוצריהם ומופצים ברישיונות שלהם, כמפורט בדף המודלים.
+© 2026 לב טוב דיגיטל. כל הזכויות שמורות. המודלים שייכים ליוצריהם ומופצים ברישיונות שלהם, כמפורט למעלה.
 
 </div>
