@@ -4,7 +4,7 @@
 
 עומדים בכל תיבת טקסט, לוחצים על המיקרופון ליד השעון ומדברים. הטקסט נכתב שם, ובתיבת חיפוש גם מופעל החיפוש. הזיהוי נעשה כולו במחשב, בלי אינטרנט.
 
-**[להורדת קובץ ההתקנה, גרסה 1.9](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
+**[להורדת קובץ ההתקנה, גרסה 1.9.1](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
 
 ## התקנה
 1. מורידים את `KolType-Setup.exe` מהקישור שלמעלה ומפעילים. אין צורך בהרשאות מנהל.
