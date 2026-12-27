@@ -4,12 +4,16 @@
 
 עומדים בכל תיבת טקסט, לוחצים על המיקרופון ליד השעון ומדברים. הטקסט נכתב שם, ובתיבת חיפוש גם מופעל החיפוש. הזיהוי נעשה כולו במחשב, בלי אינטרנט.
 
-**[להורדת קובץ ההתקנה, גרסה 1.9.2](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
+**[להורדת קובץ ההתקנה, גרסה 1.9.3](https://raw.githubusercontent.com/Lev-Good/KolType-releases/main/KolType-Setup.exe)**
+
+**גיטהאב חסום אצלכם?** אותו קובץ נמצא גם ב־Google Drive. מעתיקים את הכתובת לדפדפן ומוחקים ממנה את הכוכביות:
+
+`https://drive.google.com/file/d/1tpzaljisd8q*****NjTr_1XOaS6xqXkUGmfMR/view`
 
 ## התקנה
 1. מורידים את `KolType-Setup.exe` מהקישור שלמעלה ומפעילים. אין צורך בהרשאות מנהל.
 2. אם Windows מציג אזהרה: "מידע נוסף" ← "הפעל בכל זאת".
-3. בוחרים מנוע זיהוי, והוא יורד פעם אחת. אם מקור ההורדה חסום בסינון, התוכנה עוברת לבד למקור אחר.
+3. בוחרים מנוע זיהוי, והוא יורד פעם אחת. אם מקור ההורדה חסום בסינון, התוכנה עוברת לבד למקור אחר: Hugging Face, גיטהאב ו־Google Drive. מי שיודע שהראשונים חסומים אצלו מדליק במסך ההכנה "להוריד קודם מ־Google Drive".
 
 ## מה עוד יש
 - מילון תורני: מתקן מונחים, ראשי תיבות ודפים, ומחזיר לכתיב הרגיל מילים שנאמרו בהגייה ישיבתית. שיעור כזה עדיין דורש הגהה, ויידיש אינה נתמכת. אפשר לכבות
@@ -30,6 +34,10 @@
 מורידים במחשב אחר את אחד הקבצים, מעבירים, ובוחרים בתוכנה "יש לי כבר את הקובץ…":
 - [המנוע המהיר, 0.7 ג'יגה](https://huggingface.co/thewh1teagle/parakeet-tdt-0.6b-v3-he/resolve/003720491ed0d2699a4c9e204b9ca19d6f1fe8a1/parakeet-tdt-0.6b-v3-he.q8_0.gguf)
 - [המנוע המדויק, 1.6 ג'יגה](https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ggml/resolve/2130c78e4a9cb4914cc4df91a1c3031407789705/ggml-model.bin)
+
+אותם קבצים ב־Google Drive (מוחקים את הכוכביות מהכתובת):
+- המנוע המהיר: `https://drive.google.com/file/d/1QRMYB8V8n3a*****tVGXgLd4dDgEN1hbU0pN6/view`
+- המנוע המדויק: `https://drive.google.com/file/d/11un_bS5GfNz*****IHUYxoPvuJdDy3GWJ3MlJ/view`
 
 ## התיקייה `models`
 עותק מדויק של המודלים, מחולק לחלקים של 90 מ"ב. התוכנה מורידה ומחברת אותם לבד כשהמקור הראשי חסום. **אין למחוק או לשנות את הקבצים האלה.**
